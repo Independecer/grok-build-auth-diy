@@ -1,0 +1,12 @@
+
+
+重新生成新的json配置文件步骤，打开powershell执行下面命令：
+
+cd d:\develop\grok-build-auth-main
+.venv\Scripts\Activate.ps1
+$env:PLAYWRIGHT_BROWSERS_PATH = "D:/playwright-browsers"
+python retry_oauth_from_sso.py --oauth-debug
+
+
+
+
